@@ -6,7 +6,7 @@ lang: en
 permalink: /en/
 ---
 
-FVSS is a ** workshop headquartered in Japan**. We promote research exchange in formal verification and system safety.
+FVSS is a **workshop headquartered in Japan**. We promote research exchange in formal verification and system safety.
 
 ## Activities
 
