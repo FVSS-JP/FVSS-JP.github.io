@@ -1,12 +1,12 @@
 ---
 layout: bilingual
-title: "International Workshop on Formal Verification and System Safety (FVSS)"
-description: "FVSS is an international workshop headquartered in Japan, focusing on formal verification and system safety."
+title: "Workshop on Formal Verification and System Safety (FVSS)"
+description: "FVSS is a workshop headquartered in Japan, focusing on formal verification and system safety."
 lang: en
 permalink: /en/
 ---
 
-FVSS is an **international workshop headquartered in Japan**. We promote research exchange in formal verification and system safety.
+FVSS is a ** workshop headquartered in Japan**. We promote research exchange in formal verification and system safety.
 
 ## Activities
 
@@ -25,11 +25,11 @@ We provide opportunities for research exchange through talks, poster presentatio
 
 - **Dates**: August 31–September 2, 2027 (tentative)
 - **Duration**: 3 days / 2 nights
-- **Venue**: To be announced
+- **Venue**: [TOSEI HOTEL & SEMINAR MAKUHARI](https://tosei-hotelseminar.co.jp/makuhari/seminar/)
 - **Organizing Committee**:
   - **Chair**: Kazuki Watanabe (National Institute of Informatics, Assistant Professor)
-  - **Local Arrangements**: Kazumune Hashimoto (The University of Osaka, Associate Professor)
-  - **Publicity**: Ken Sakayori (The University of Tokyo, Assistant Professor)
-  - **Sponsorship and Diversity**: Duong Dinh Tran (Japan Advanced Institute of Science and Technology, Assistant Professor)
+  - **Vice Chair & Local Arrangements**: Kazumune Hashimoto (The University of Osaka, Associate Professor)
+  - **Vice Chair & Publicity**: Ken Sakayori (The University of Tokyo, Assistant Professor)
+  - **Vice Chair & Sponsorship and Diversity**: Duong Dinh Tran (Japan Advanced Institute of Science and Technology, Assistant Professor)
 
 {% include retreat-program.html %}
