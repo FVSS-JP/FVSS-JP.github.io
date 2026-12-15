@@ -32,4 +32,4 @@ We provide opportunities for research exchange through talks, poster presentatio
   - **Vice Chair & Publicity**: Ken Sakayori (The University of Tokyo, Assistant Professor)
   - **Vice Chair & Sponsorship and Diversity**: Duong Dinh Tran (Japan Advanced Institute of Science and Technology, Assistant Professor)
 
-{% include retreat-program.html %}
+<!-- {% include retreat-program.html %} -->

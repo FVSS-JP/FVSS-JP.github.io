@@ -32,4 +32,4 @@ FVSSは、**日本に本部を置くワークショップ**です。形式検証
   - **副運営委員長•広報担当**：酒寄健（東京大学•助教）
   - **副運営委員長•スポンサー対応及びダイバーシティ担当**：Duong Dinh Tran（北陸先端科学技術大学院大学•助教）
 
-{% include retreat-program.html %}
+<!-- {% include retreat-program.html %} -->
