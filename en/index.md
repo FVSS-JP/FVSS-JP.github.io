@@ -31,5 +31,7 @@ We provide opportunities for research exchange through talks, poster presentatio
   - **Vice Chair & Local Arrangements**: Kazumune Hashimoto (The University of Osaka, Associate Professor)
   - **Vice Chair & Publicity**: Ken Sakayori (The University of Tokyo, Assistant Professor)
   - **Vice Chair & Sponsorship and Diversity**: Duong Dinh Tran (Japan Advanced Institute of Science and Technology, Assistant Professor)
+- **Program Committee**:
+  - TBA
 
 <!-- {% include retreat-program.html %} -->
