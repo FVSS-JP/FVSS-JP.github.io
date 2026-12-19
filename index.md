@@ -23,7 +23,7 @@ FVSSは、**日本に本部を置くワークショップ**です。形式検証
 
 ### 第一回合宿 (FVSS2027)
 
-- **開催時期**：2027年8月30日から9月1日（予定）
+- **開催時期**：2027年8月30日から9月1日
 - **期間**：2泊3日
 - **会場**：[TOSEI HOTEL & SEMINAR MAKUHARI](https://tosei-hotelseminar.co.jp/makuhari/seminar/)
 - **運営委員**: 
